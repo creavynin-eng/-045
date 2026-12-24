@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dua and Doodles · Paper, prayer, purpose</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito:wght@400;600;800&family=Gaegu:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="#top"><img src="logo.png" alt="">Dua and Doodles</a>
+<nav><a href="#journals">Journals</a><a href="#stickers">Stickers</a><a href="#bookmarks">Bookmarks</a></nav>
+<a class="btn small" href="#order">My list <b id="count">0</b></a></header>
+<main id="top">
+<section class="hero">
+ <div class="copy"><h1>Little things to make your days prettier.</h1>
+ <p>Faith-based and everyday stationery from Mumbai: journals, planners, stickers and bookmarks.</p>
+ <a class="btn" href="#journals">Shop the collection</a> <a class="btn ghost" href="#stickers">Play with stickers</a></div>
+ <div class="scene" id="scene" aria-label="Muslimah Journal styled with stickers">
+  <img class="layer cover" data-d="14" src="planner-cover.jpg" alt="The Yearly Planner">
+  <figure class="layer print" data-d="28"><img src="hero-journal.jpg" alt="Muslimah Journal beside a candle"><figcaption>the Muslimah Journal ♡</figcaption></figure>
+  <img class="layer st s1" data-d="60" src="sticker-1.png" alt=""><img class="layer st s2" data-d="75" src="sticker-0.png" alt=""><img class="layer st s3" data-d="50" src="sticker-7.png" alt="">
+ </div>
+</section>
+
+<section id="journals">
+ <h2>Pages for your deen, your dreams and yourself</h2>
+ <article class="product"><div class="photo"><img src="journal-coffee.jpg" alt="Muslimah Journal with iced coffee" loading="lazy"></div>
+  <div><h3>Muslimah Journal</h3><p>For building better habits and becoming a little more intentional every day.</p>
+  <ul><li>Daily niyyah (intention)</li><li>Salah tracker and Qur’an progress</li><li>Top 3 for today, and gratitude</li><li>Weekly reflection</li></ul>
+  <button class="btn" data-add="Muslimah Journal">Add to my list</button></div></article>
+ <article class="product flip"><div class="photo"><img src="planner-cover.jpg" alt="Yearly Planner cover" loading="lazy"></div>
+  <div><h3>The Yearly Planner</h3><p>The whole year in one gingham-wrapped place.</p>
+  <ul><li>Yearly vision, goals and year at a glance</li><li>Islamic dates, birthdays and occasions</li><li>Monthly and weekly planning pages</li><li>Daily salah tracker and Jummah checklist</li><li>Budget planner with giving</li></ul>
+  <button class="btn" data-add="Yearly Planner">Add to my list</button></div></article>
+</section>
+
+<section class="salah">
+ <div><h2>Try a page: today’s salah</h2><p>Tap a heart after each prayer. Small and consistent counts.</p></div>
+ <div class="page"><div id="hearts"></div><p id="msg" aria-live="polite">0 of 5 filled</p><img src="planner-inside.jpg" alt="Real journal and planner pages" loading="lazy"></div>
+</section>
+
+<section id="stickers">
+ <h2>Pick one up. Stick it anywhere.</h2>
+ <p>Drag the stickers and sticky notes around the page with your finger or mouse.</p>
+ <div class="board" id="board">
+  <span class="tape"></span>
+  <div class="note drag" style="--x:5;--y:6;--r:-4deg" tabindex="0">bismillah, start with one page ♡</div>
+  <div class="note yellow drag" style="--x:58;--y:62;--r:5deg" tabindex="0">to do:<br>pray, plan, breathe</div>
+  <div class="note blue drag" style="--x:8;--y:68;--r:3deg" tabindex="0">your thoughts deserve a little space</div>
+ </div>
+ <div class="row"><button class="btn ghost" id="reset">Tidy the page</button><button class="btn" data-add="Sticker sheets">Add stickers to my list</button></div>
+ <figure class="wide"><img src="sticker-sheet.jpg" alt="Sticker sheets on the planner" loading="lazy"><figcaption>the real sheets, fresh from the desk</figcaption></figure>
+</section>
+
+<section id="bookmarks">
+ <h2>Never lose your page (or your peace)</h2>
+ <div class="marks">
+  <img src="bookmark-1.jpg" alt="Grateful heart bookmark" loading="lazy"><img src="bookmark-2.jpg" alt="Guided bookmark" loading="lazy"><img src="bookmark-3.jpg" alt="Alhamdulillah bookmark" loading="lazy"><img src="bookmark-4.jpg" alt="Knowledge bookmark" loading="lazy">
+ </div>
+ <button class="btn" data-add="Paper bookmarks">Add bookmarks to my list</button>
+ <article class="product"><div class="photo"><img src="magnetic.jpg" alt="Magnetic pancake bookmark clipped on a page" loading="lazy"></div>
+  <div><h3>Cutesy magnetic bookmarks</h3><p>They clip onto the page and stay put.</p><button class="btn" data-add="Magnetic bookmarks">Add to my list</button></div></article>
+</section>
+
+<section class="pack"><img src="packing.jpg" alt="An order being packed in a pink mailer" loading="lazy">
+ <div><h2>Packed by hand, with love and du’a</h2><p>Every little parcel makes a thoughtful gift, for a friend or for yourself.</p></div></section>
+
+<section id="order"><h2>Your list</h2>
+ <ul id="list"></ul>
+ <button class="btn" id="send">Copy message and open Instagram</button>
+ <p id="status" aria-live="polite">Prices and availability are confirmed in DMs.</p></section>
+</main>
+<footer><img src="logo.png" alt="Dua and Doodles logo"><p>Paper, prayer, purpose. Made in Mumbai.</p><a href="https://instagram.com/duaanddoodles.in" target="_blank" rel="noopener">@duaanddoodles.in</a><small>Website concept preview</small></footer>
+<script src="script.js"></script></body></html>
